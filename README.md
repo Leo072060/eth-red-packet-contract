@@ -14,6 +14,14 @@ The project was built with Foundry as a Solidity learning and hackathon prototyp
 - Read-only packet info query
 - Foundry test coverage for creation, claiming, expiry, refund, and revert cases
 
+## Screenshots
+
+Current local demo UI:
+
+![RedPacket dApp hero and wallet preview](pictures/Snipaste_2026-05-24_23-00-36.png)
+
+![RedPacket dApp packet actions preview](pictures/Snipaste_2026-05-24_23-00-43.png)
+
 ## Contract
 
 The main contract is [src/RedPacket.sol](src/RedPacket.sol).
@@ -32,6 +40,8 @@ Core functions:
 - Solidity `^0.8.20`
 - Foundry
 - forge-std
+- Vite + React + TypeScript
+- wagmi + viem
 
 ## Getting Started
 
@@ -84,6 +94,43 @@ forge script script/DeployRedPacket.s.sol:DeployRedPacket \
 ```
 
 For a testnet, replace the RPC URL and private key with your own values.
+
+## Frontend
+
+The dApp frontend lives in [web](web) and targets local Anvil by default.
+
+1. Start Anvil:
+
+```sh
+anvil
+```
+
+2. Deploy the contract:
+
+```sh
+forge script script/DeployRedPacket.s.sol:DeployRedPacket \
+  --rpc-url http://127.0.0.1:8545 \
+  --private-key <ANVIL_PRIVATE_KEY> \
+  --broadcast
+```
+
+3. Configure the frontend contract address:
+
+```sh
+cp web/.env.example web/.env
+```
+
+Then edit `web/.env` and set `VITE_RED_PACKET_ADDRESS` to the deployed contract address.
+
+4. Run the frontend:
+
+```sh
+cd web
+npm install
+npm run dev
+```
+
+Open the local Vite URL, connect a wallet on chain ID `31337`, and use the app to create, inspect, claim, and refund red packets.
 
 ## Tests
 
