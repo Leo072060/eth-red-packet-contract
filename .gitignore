@@ -1,0 +1,20 @@
+# Foundry build artifacts
+cache/
+out/
+
+# Broadcasts and local chain traces
+broadcast/
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Package manager caches
+node_modules/
