@@ -1,6 +1,6 @@
-# RedPacket
+# ETH Red Packet Smart Contract
 
-RedPacket is a simple Ethereum smart contract for creating and claiming ETH red packets, inspired by the "grab a red envelope" experience in social payment apps.
+ETH Red Packet Smart Contract is a simple Ethereum smart contract project for creating and claiming ETH red packets, inspired by the "grab a red envelope" experience in social payment apps.
 
 The project was built with Foundry as a Solidity learning and hackathon prototype. A creator deposits ETH, chooses how many people can claim, and sets an expiry time. Claimers can each grab once, receive a pseudo-random share, and the creator can refund any remaining ETH after expiry.
 
@@ -18,9 +18,9 @@ The project was built with Foundry as a Solidity learning and hackathon prototyp
 
 Current local demo UI:
 
-![RedPacket dApp hero and wallet preview](pictures/Snipaste_2026-05-24_23-00-36.png)
+![ETH Red Packet dApp hero and wallet preview](pictures/Snipaste_2026-05-24_23-00-36.png)
 
-![RedPacket dApp packet actions preview](pictures/Snipaste_2026-05-24_23-00-43.png)
+![ETH Red Packet dApp packet actions preview](pictures/Snipaste_2026-05-24_23-00-43.png)
 
 ## Contract
 
